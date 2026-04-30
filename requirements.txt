@@ -8,5 +8,3 @@ Requerimientos:
 Requiere tecnología FastAPI que implemente URLs ya existenes para crear las suyas
  Ejm: https://picsum.photos/500/300 <- Para fotos
     : https://ik.imagekit.io/demo/sample-video.mp4?tr=w-400,h-300 <- Para videos
-
-Tecnologías: APIFast
