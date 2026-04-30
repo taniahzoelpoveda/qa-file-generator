@@ -1,0 +1,12 @@
+Requerimientos: 
+    Como QA requiero de diversos archivos para realizar pruebas
+    Me gustaría imágenes de diferentes tamaños, pesos y formato
+    Me gustaría archivos de diferentes tamaños, pesos y formato
+    Me gustaría videos de diferentes tamaños, pesos y formato
+    Me gustaría audios de diferentes tamaños, pesos y formato
+
+Requiere tecnología FastAPI que implemente URLs ya existenes para crear las suyas
+ Ejm: https://picsum.photos/500/300 <- Para fotos
+    : https://ik.imagekit.io/demo/sample-video.mp4?tr=w-400,h-300 <- Para videos
+
+Tecnologías: APIFast
